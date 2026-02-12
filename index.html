@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¿Quieres ser mi San Valentín? 💝</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Quicksand:wght@300;400;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Corazones flotantes de fondo -->
+    <div id="fondo-corazones"></div>
+
+    <div class="container" id="app">
+        <!-- Pantalla 1: Formulario -->
+        <div id="pantalla1" class="pantalla">
+            <h1>💝 San Valentín 2026 💝</h1>
+            <div class="form-group">
+                <label>¿Cómo te llamas, amor?</label>
+                <input type="text" id="nombre1" placeholder="Nombre y Apellido" autocomplete="off">
+            </div>
+            <div class="form-group">
+                <label>¿Y el nombre de tu enamorado?</label>
+                <input type="text" id="nombre2" placeholder="Nombre y Apellido" autocomplete="off">
+            </div>
+            <div class="form-group">
+                <label>¿Cuándo comenzó nuestra historia? 📅</label>
+                <input type="date" id="fecha-inicio">
+            </div>
+            <div style="text-align: center;">
+                <button class="btn" onclick="siguientePantalla()">
+                    Comenzar nuestra historia 💕
+                </button>
+            </div>
+        </div>
+
+        <!-- Pantalla 2: Pregunta -->
+        <div id="pantalla2" class="pantalla oculto">
+            <div class="pregunta-container">
+                <div class="pregunta">
+                    💝 ¿Quieres ser mi San Valentín? 💝
+                </div>
+                <div class="botones">
+                    <button class="btn btn-si" onclick="decirSi()">¡SÍ! 💖</button>
+                    <button class="btn btn-no" id="btnNo" onclick="moverBoton()">No 💔</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Pantalla 3: Árbol y Reloj -->
+        <div id="pantalla3" class="pantalla oculto">
+            <div class="arbol-container">
+                <h2 id="mensaje-pareja"></h2>
+
+                <!-- Árbol con corazones -->
+                <div class="arbol">
+                    🌳
+                    <div id="corazones-arbol" style="position: relative; display: inline-block;">
+                        <span class="corazon" style="top: -30px; left: -20px;">❤️</span>
+                        <span class="corazon" style="top: -50px; left: 0px;">❤️</span>
+                        <span class="corazon" style="top: -40px; left: 30px;">❤️</span>
+                        <span class="corazon" style="top: -20px; left: -30px;">❤️</span>
+                        <span class="corazon" style="top: -60px; left: 20px;">❤️</span>
+                        <span class="corazon" style="top: -45px; left: -10px;">❤️</span>
+                        <span class="corazon" style="top: -25px; left: 40px;">❤️</span>
+                    </div>
+                </div>
+
+                <div class="reloj">
+                    <div style="font-size: 1.5em; color: #d43f3f;">⌛ Tiempo juntos ⌛</div>
+                    <div class="tiempo" id="tiempo-relacion"></div>
+                    <div style="margin-top: 15px; color: #b33b3b;">
+                        ✨ Y cada segundo sigue creciendo nuestro amor ✨
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
